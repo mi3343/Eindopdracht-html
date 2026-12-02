@@ -113,7 +113,7 @@ body {
 .live-dot::after {
     content: "●";
     position: absolute;
-    top: 0px;
+    top: -1px;
     left: 17px;
     animation-name: pulseren;
     animation-duration: 1s;

@@ -1,0 +1,93 @@
+@keyframes fadeInGrey{
+    from {background-color: rgba(113, 113, 113, 0);}
+    to {background-color: rgb(94, 94, 94);}
+}
+
+@keyframes fadeInRed {
+    from {background-color: rgb(255, 62, 62,0);}
+    to {background-color: rgb(255, 62, 62);}
+}
+
+body {
+    margin: 0px;
+    background-color: rgb(66, 66, 66);
+}
+
+.videos {
+
+}
+
+.logo-header img {
+    height: 90px;
+}
+
+.logo-header button {
+    background-color: rgba(0, 0, 0, 0);
+    border: 0px;
+    border-radius: 5px;
+}
+
+.logo-header button:active {
+    background-color: rgb(94, 94, 94);
+}
+
+.nav-bar ul{
+    list-style-type: none;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    text-decoration: none;
+    background-color: rgb(66, 66, 66);
+    padding: 5px 20px;
+    border-bottom: 1px solid rgb(158, 158, 158);
+}
+
+.hyperlinks-header {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.hyperlinks a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 23px;
+    font-family: Tahoma, Verdana, sans-serif;
+    padding: 10px;
+    padding-left: 17px;
+    padding-right: 17px;
+    border-radius: 5px;
+    background-color: rgb(66,66,66);
+}
+
+.hyperlinks a:hover{
+    background-color: rgb(94, 94, 94);
+    animation-name: fadeInGrey;
+    animation-duration: 0.5s;
+}
+
+.live-link a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 23px;
+    font-family: Tahoma, Verdana, sans-serif;
+    padding: 10px;
+    padding-left: 17px;
+    padding-right: 17px;
+    border-radius: 5px;
+    background-color: rgb(94, 94, 94);
+}
+
+.live-link a:hover {
+    animation-name: fadeInRed;
+    animation-duration: 0.5s;
+    background-color: rgb(255, 62, 62);
+}
+
+.live-link {
+    
+}

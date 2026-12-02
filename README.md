@@ -1,3 +1,3 @@
-Ik heb het logo van mijn website nieuwe krant zelf via canvas gemaakt
+Dit is mijn eindopdracht. 
 
-Mijn inspiratie is de nos.nl website.
+Ik heb er voor gekozen om een nieuws website te maken. Als inspiratie gebruik ik nos.nl.

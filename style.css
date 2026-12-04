@@ -339,11 +339,13 @@ footer li a:hover {
     box-sizing: border-box;
     border-radius: 10px;
     background-color: rgb(255, 184, 184, 0);
-    margin-bottom: 15px;
+    margin-bottom: 3px;
+    overflow: hidden;
 }
 
 
 .artikel-vakje figcaption {
+    margin-top: 5px;
     flex-grow: 1;
 }
 
@@ -358,12 +360,31 @@ footer li a:hover {
     text-decoration: underline;
 }
 
+.artikel-foto {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
 .artikel-vakje img {
     width: 100%;
     aspect-ratio: 3/2;
     object-fit: cover;
-    border-radius: 10px;
+    display: block;
 }
+
+.artikel-vakje img:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+    animation-name: zoomIn;
+    animation-duration: 0.5s;
+}
+
+.artikel-vakje img:not(:hover){
+    transform: scale(1.0);
+    animation-name: zoomOut;
+    animation-duration: 0.5s;
+}
+
 
 /* Artikels eind */
 
@@ -382,10 +403,6 @@ footer li a:hover {
         margin-left: 10%;
         margin-right: 10%;
     }
-}
-
-@media (min-width: 1600px) {
-    
 }
 
 @media (max-width: 800px) {
@@ -413,5 +430,9 @@ footer li a:hover {
 
     .artikel-container{
         grid-template-columns: 1fr 1fr;
+    }
+
+    .top-artikel a {
+        font-size: 25px;
     }
 }

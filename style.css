@@ -1,3 +1,4 @@
+/* Animaties start */
 @keyframes fadeInGrey{
     from {background-color: rgba(113, 113, 113, 0);}
     to {background-color: rgb(94, 94, 94);}
@@ -42,6 +43,7 @@
     from {background-color: rgb(65, 65, 65);} 
     to {background-color: rgb(94, 94, 94);}
 }
+/* Animaties eind */
 
 body {
     margin: 0px;
@@ -61,6 +63,7 @@ body {
     z-index: 9999;
 }
 
+/* Header start */
 .logo-header img {
     height: 70px;
 }
@@ -121,8 +124,9 @@ body {
     animation-name: fadeOutGrey;
     animation-duration: 0.3s;
 }
+/* Header eind */
 
-
+/* Live knop start */
 .live-link-box {
     display: flex;
     align-items: center;
@@ -178,7 +182,9 @@ body {
         color: rgb(255, 62, 62);
     }
 }
+/* Live knop eind */
 
+/* Topartikel start */
 .top-artikel {
     display: flex;
     justify-content: center;
@@ -227,7 +233,9 @@ body {
 .top-artikel-text:hover {
     text-decoration: underline;
 }
+/* Topartikel eind */
 
+/* Footer start */
 footer {
     border-top: 1px solid rgb(77, 77, 77);
     background-color: rgb(32, 32, 32);
@@ -309,7 +317,9 @@ footer li a:hover {
     text-decoration: underline;
     color: rgb(160, 160, 160);
 }
+/* Footer eind */
 
+/* Schermgrootte start */
 @media (min-width: 1000px){
     .top-artikel {
         width: 50%;

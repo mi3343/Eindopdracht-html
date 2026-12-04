@@ -283,14 +283,14 @@ footer ul button div {
 
 footer button:hover {
     animation-name: footerButtonFadeIn;
-    animation-duration: 0.5s;
+    animation-duration: 0.3s;
     background-color: rgb(65, 65, 65);
 }
 
 footer button:not(:hover) {
     background-color: rgb(94, 94, 94);
     animation-name: footerButtonFadeOut;
-    animation-duration: 0.5s;
+    animation-duration: 0.3s;
 }
 
 footer ul button img {

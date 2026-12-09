@@ -28,8 +28,28 @@
                 </div>
             </ul>
             </div>
+            <button class="hamburger-knop" id="hamburger" onclick="OpenMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
         </nav>
     </header>
+    
+    <div class="menu-achtergrond" id="menu-achtergrond" onclick="SluitMenu()"></div>
+    <div class="zijbalk" id="zijbalk">
+        <button class="sluit-knop" onclick="SluitMenu()" aria-label="Menu sluiten">✕</button>
+        <ul class="hyperlinks-zijbalk">
+            <li class="hyperlinks"><a href="index.html">Home</a></li>
+            <li class="hyperlinks"><a href="sport.html">Sport</a></li>
+            <li class="hyperlinks"><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="live-link-box">
+            <div class="live-link"><a href="live.html">Live</a></div>
+            <p class="live-dot">●</p>
+        </div>
+    </div>
 
     <div class="top-artikel">
         <img src="images/topartikel1.png" alt="foto van top artikel">

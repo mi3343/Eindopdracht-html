@@ -28,32 +28,54 @@
                 </div>
             </ul>
             </div>
+            <button class="hamburger-knop" id="hamburger" onclick="OpenMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
         </nav>
     </header>
-
+    
+    <div class="menu-achtergrond" id="menu-achtergrond" onclick="SluitMenu()"></div>
+    <div class="zijbalk" id="zijbalk">
+        <button class="sluit-knop" onclick="SluitMenu()" aria-label="Menu sluiten">✕</button>
+        <ul class="hyperlinks-zijbalk">
+            <li class="hyperlinks"><a href="index.html">Home</a></li>
+            <li class="hyperlinks"><a href="sport.html">Sport</a></li>
+            <li class="hyperlinks"><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="live-link-box">
+            <div class="live-link"><a href="live.html">Live</a></div>
+            <p class="live-dot">●</p>
+        </div>
+    </div>
 <section class="container-input">
+    <div class="container-input-div">
+        <h1>Contact ons</h1>
+    </div>
     <form>
         <div>
-            <h1>Contact ons</h1>
+            <input type="text" placeholder="Voornaam">
         </div>
         <div>
-            <label>E-mail : </label>
-            <input type="email">
+            <input type="text" placeholder="Achternaam">
         </div>
         <div>
-            <label>Voornaam : </label>
-            <input type="text">
+            <input type="email" placeholder="E-mail">
         </div>
         <div>
-            <label>Tel : </label>
-            <input type="tel">
+            <input type="tel" placeholder="Telefoonnummer">
+        </div>
+        <div>
+            <input id=opmerking type="text"  placeholder="Opmerking">
         </div>
         <div>
             <select>
-            <option value="leeg">Kies een optie</option>
+            <option value="leeg">Kies een optie...</option>
             <option value="feedback">Feedback</option>
             <option value="nieuwscheck">Nieuws check</option>
-            <option value="3">3</option>
+            <option value="3">Review</option>
             </select>
         </div>
     </form>
